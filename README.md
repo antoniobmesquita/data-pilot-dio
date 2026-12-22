@@ -21,6 +21,8 @@ A regra do projeto é: **o Python calcula, a IA só explica.** O agente foi feit
 
 ![Painel de vendas](prints/painel.png)
 
+![Painel de vendas](prints/painel2.png)
+
 ![Conversa com os dados](prints/chat.png)
 
 ## Dados
